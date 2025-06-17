@@ -1,4 +1,3 @@
-# Wiki Navigation
 
 - [Home](Home)
 - [Surge](Surge)
