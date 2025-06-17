@@ -1,8 +1,8 @@
 # Wiki Navigation
 
 - [Home](Home)
-- **Surge**
-  - [Intake](Surge Intake)
+- [Surge](Surge Intake)
+  - [Intake](Surge)
   - [Enrollment](Surge Enrollment)
   - [MoveIn](Surge MoveIn)
   - [Progress](Surge Progress)
