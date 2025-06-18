@@ -1,1 +1,1 @@
-_[Copyright 2025 Whetstone Studio](https://whetstonestudio.com)_
+_[**Copyright 2025 Whetstone Studio**](https://whetstonestudio.com)_
