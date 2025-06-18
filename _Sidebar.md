@@ -7,3 +7,4 @@
   - [MoveIn](Surge-MoveIn)
   - [Progress](Surge-Progress)
   - [Exit](Surge-Exit)
+  - [Analytics](Surge-Analytics)
