@@ -3,6 +3,7 @@
 - [**Surge**](Surge)
   - [**Search**](Surge-Search)
   - [**New**](Surge-New)
+  - [**Status**](Surge-Status)
   - [**Intake**](Surge-Intake)
   - [**MoveIn**](Surge-MoveIn)
   - [**Progress**](Surge-Progress)
