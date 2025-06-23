@@ -13,6 +13,6 @@
 
 ![image](https://github.com/user-attachments/assets/5aac6aed-5cb0-472e-bbbc-c48dab07c1c0)
 
-Enter the data from the MoveIn report exactly as it appears on the paper form and click Create MoveIn at the bottom to complete.
+* Enter the data from the MoveIn report exactly as it appears on the paper form and click Create MoveIn at the bottom to complete.
 
 ![image](https://github.com/user-attachments/assets/ddaea2ab-7dc8-4cb4-b216-108a0a312039)
