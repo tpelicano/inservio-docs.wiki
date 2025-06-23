@@ -7,4 +7,8 @@
 
 ## Progress Report data input
 
+* Access the client record via the search page, the client Status page is displayed.
+* Click the Progress tab on the right
+* Click the plus icon to add a Progress record.
+
 <img width="1702" alt="image" src="https://github.com/user-attachments/assets/aa47ea92-7ec3-4e68-8d88-318d5515632d" />
