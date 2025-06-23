@@ -1,4 +1,4 @@
-## Welcome to the InServio Documentation
+## Welcome to the InServio Documentation 
 
 InSERVio® is Whetstone Studio®’s flagship custom Case & Client Management, Email & Text Broadcaster, Event & Grant Administration software solution. Backed by our lightning- fast database architecture, InSERVio® is the only modular CRM, Communication, Event Scheduling, Grant Management, and Analytics Reporting system that offers Facial Recognition, eliminating duplicate client profiles. With true API integration capabilities and a full-function mobile app, InSERVio® is well-crafted to meet your needs.
 
