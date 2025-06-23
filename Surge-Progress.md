@@ -26,8 +26,11 @@
 * After saving the report, Click the Members tab at the top of the page
 * Using the plus icon add any member changes since the Intake form or last progress report.
 
+![image](https://github.com/user-attachments/assets/7f5b6191-33ed-44a7-8598-fa849c7cb9c5)
 
 ## Enter changed Community Services
 
 * Click the Community Services tab and click the plus icon to add any Community Services entries changed since the Intake form or last progress report.
+
+![image](https://github.com/user-attachments/assets/20248731-9da6-4eab-9643-406175eff2fb)
 
